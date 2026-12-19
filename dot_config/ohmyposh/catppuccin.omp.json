@@ -17,11 +17,11 @@
       "segments": [
         {
           "type": "os",
-          "style": "diamond",
+          "style": "powerline",
           "background": "p:blue",
           "foreground": "p:text",
-          "leading_diamond": "\ue0b6",
-          "trailing_diamond": "\ue0b4",
+          "leading_powerline_symbol": "\ue0b6",
+          "powerline_symbol": "\ue0b4",
           "template": " {{ .Icon }} "
         },
         {
